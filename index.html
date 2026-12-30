@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090914" />
+  <title>NEON PANIC — survive the signal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Neon Panic home"><span class="mark">✳</span> NEON<span class="dim">PANIC</span></a>
+      <div class="top-meta"><span class="live-dot"></span> ARCADE SYSTEM ONLINE <span class="meta-sep">/</span> BUILD 001</div>
+      <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">♪ SOUND ON</button>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow"><span>01</span> &nbsp; THE SURVIVAL PROTOCOL</div>
+      <h1>DON'T<br><span>GET</span> <em>GOT.</em></h1>
+      <p class="lede">The arena is hungry. You're a tiny spark with questionable odds.<br>Collect energy. Dodge the chaos. Make it weird.</p>
+    </section>
+
+    <section class="game-layout">
+      <div class="game-frame">
+        <div class="game-head"><span><i class="live-dot"></i> LIVE ARENA</span><span id="gameState">AWAITING PLAYER</span><span>◈ <b id="level">01</b></span></div>
+        <div class="canvas-wrap">
+          <canvas id="game" width="900" height="560" aria-label="Neon Panic game arena"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="overlay-card">
+              <div class="overlay-symbol">✳</div>
+              <div class="overlay-kicker" id="overlayKicker">YOUR REFLEXES HAVE BEEN SUMMONED</div>
+              <h2 id="overlayTitle">READY<br>WHEN YOU ARE.</h2>
+              <p id="overlayText">Move like you mean it. Collect the little diamonds.<br>Try not to become a cautionary tale.</p>
+              <button class="start-btn" id="startBtn">START RUN <span>↗</span></button>
+              <div class="keys-hint">WASD / ARROWS TO MOVE <span>·</span> SPACE TO DASH</div>
+            </div>
+          </div>
+          <div class="hud hud-score"><span>SCORE</span><strong id="score">000000</strong></div>
+          <div class="hud hud-time"><span>TIME ALIVE</span><strong id="time">00:00</strong></div>
+          <div class="dash-hud"><span>DASH</span><div class="dash-track"><i id="dashFill"></i></div></div>
+        </div>
+        <div class="game-foot"><span>✦ <b id="orbCount">0</b> ENERGY CELLS</span><span>BEST RUN <b id="best">000000</b></span><span class="foot-right">NO MERCY. JUST VIBES.</span></div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="panel-block objective"><div class="panel-label">MISSION BRIEF <span>↘</span></div><h3>STAY<br>ALIVE.</h3><p>Every second gets spicier. The pink things are not your friends.</p><div class="mini-rule"></div><div class="objective-row"><span>01</span> COLLECT ENERGY <b>◇</b></div><div class="objective-row"><span>02</span> AVOID THE HAZARDS <b>✕</b></div><div class="objective-row"><span>03</span> DON'T PANIC <b>☺</b></div></div>
+        <div class="panel-block controls"><div class="panel-label">YOUR CONTROLS <span>⌘</span></div><div class="control-row"><div class="keycap">W</div><div class="keycap-pair"><div class="keycap">A</div><div class="keycap">S</div><div class="keycap">D</div></div><span>MOVE</span></div><div class="control-row"><div class="keycap wide">SPACE</div><span>DASH / ESCAPE</span></div><div class="control-row"><div class="keycap">P</div><span>PAUSE</span></div></div>
+        <div class="quote-block"><span>“</span><p>It's not about winning.<br>It's about looking cool<br>while absolutely panicking.</p><small>— ARENA WISDOM, VOL. 1</small></div>
+      </aside>
+    </section>
+    <footer><span>MADE FOR THE FUN OF IT <b>✳</b></span><span>ONE MORE RUN? ALWAYS.</span><span>© 2026 NEON PANIC</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
